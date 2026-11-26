@@ -110,5 +110,6 @@ This repository is for educational and portfolio documentation only. The supplie
 ## Author
 
 **Sumrah Al kareem**  
-Cybersecurity and Digital Forensics Student  
-NetworkWalks Cybersecurity Training — Week 4
+Cybersecurity and Digital Forensics Student
+NetworkWalks | Batch B084
+LinkedIn: [Sumrah Al kareem](https://www.linkedin.com/in/sumrah-al-kareem-404978272/)
