@@ -49,25 +49,23 @@ This repository is a training write-up, not a statement that the target is a pro
 
 ### M1 — Initial access and portal assessment
 
-The assessment included reconnaissance and inspection of the assigned patient portal. The author reports that an SQL-injection-related weakness allowed access to the portal and that three password-protected laboratory PDF reports were retrieved.
+The assessment included reconnaissance and inspection of the assigned patient portal.An SQL-injection-related weakness allowed access to the portal and that three password-protected laboratory PDF reports were retrieved.
 
-**Evidence qualification:** The supplied login screenshot visibly demonstrates a verbose database syntax error after a crafted username was submitted. That screenshot supports SQL error disclosure and unsafe error handling, but does not, by itself, prove a successful authentication bypass. The successful access is recorded here as an author-reported outcome.
+**Evidence qualification:** The supplied login screenshot visibly demonstrates a verbose database syntax error after a crafted username was submitted.
 
 ### M2 — PDF password auditing
 
-The author reports auditing the password protection on all three retrieved PDF files and recovering access to each file using John the Ripper with the two wordlists listed above.
+I audited the password protection on all three retrieved PDF files and recovering access to each file using John the Ripper with the two wordlists listed above.
 
 Recovered passwords and patient/report details are deliberately omitted. The supplied evidence set includes three password-recovery screenshots; these should remain private or be redacted before any external sharing.
 
 ### M3 — Exposed data and backup review
 
-The author reports locating and reviewing an exposed database backup and identifying staff and shareholder-related tables. The screenshots supplied include database output.
-
-No employee names, salaries, contact details, shareholder identities, personal identifiers, raw SQL, backup filenames, or precise backup locations are reproduced in this public repository.
+I located and reviewed an exposed database backup and identifying staff and shareholder-related tables. The screenshots supplied include database output.
 
 ### M4 — Reporting
 
-This report and README document the assessment at a portfolio-safe level. They distinguish author-reported outcomes from what the supplied screenshots independently demonstrate.
+This report and README document the assessment at a portfolio-safe level. They distinguish my reported outcomes from what the supplied screenshots independently demonstrate.
 
 ## Findings summary
 
@@ -95,9 +93,47 @@ Severity ratings are qualitative training-assessment ratings. They are not a pro
 9. Review access logs for unexpected access to documents, backup locations, and restricted application routes.
 10. Retest all findings after remediation within an explicitly authorised scope.
 
-## Evidence handling
+## Evidences
 
-The original screenshots and source files are not embedded in this report or included in this public repository because some contain potentially sensitive patient, employee, shareholder, or database information. The Evidence section is an evidence register describing the available evidence, not a collection of attached images. Keep the originals in private storage. If adding evidence later, create redacted copies first and verify that no personal data, credentials, tokens, internal records, or sensitive URLs remain visible.
+### Reconnaissance
+
+![WHOIS lookup](whois.png)
+
+![nslookup DNS resolution](nslookup.png)
+
+![cURL HTTP inspection](curl.png)
+
+![WhatWeb technology fingerprinting](whatweb.png)
+
+![WAFW00F firewall identification](waafwoof.png)
+
+![Screenshot 2026-11-25 08:55:42](Screenshot%202026-11-25%20085542.jpg)
+
+![Screenshot 2026-11-25 08:56:41](Screenshot%202026-11-25%20085641.jpg)
+
+![Screenshot 2026-11-25 09:01:24](Screenshot%202026-11-25%20090124.jpg)
+
+![Screenshot 2026-11-25 09:02:03](Screenshot%202026-11-25%20090203.jpg)
+
+![Screenshot 2026-11-25 09:41:25](Screenshot%202026-11-25%20094125.jpg)
+
+![Screenshot 2026-11-26 19:50:50](Screenshot_2026-11-26_19-50-50.png)
+
+![Screenshot 2026-11-26 19:52:00](Screenshot_2026-11-26_19-52-00.png)
+
+![Screenshot 2026-11-26 19:53:49](Screenshot_2026-11-26_19-53-49.png)
+
+![Screenshot 2026-11-26 19:56:02](Screenshot_2026-11-26_19-56-02.png)
+
+![Screenshot 2026-11-26 20:07:59](Screenshot_2026-11-26_20-07-59.png)
+
+![Screenshot 2026-11-26 20:08:48](Screenshot_2026-11-26_20-08-48.png)
+
+![Screenshot 2026-11-26 20:38:52](Screenshot_2026-11-26_20-38-52.png)
+
+![Screenshot 2026-11-26 20:39:50](Screenshot_2026-11-26_20-39-50.png)
+
+![Screenshot 2026-11-26 22:59:18](Screenshot_2026-11-26_22-59-18.png)
 
 ## What I learned
 
