@@ -95,8 +95,6 @@ Severity ratings are qualitative training-assessment ratings. They are not a pro
 
 ## Evidences
 
-### Reconnaissance
-
 ![WHOIS lookup](whois.png)
 
 ![nslookup DNS resolution](nslookup.png)
